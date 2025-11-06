@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            text-decoration: none;
+            color: black;
+        }
+        div.nav-bar {
+            background-color: black;
+            width: 85%;
+            min-height: 60px;
+            position: fixed;
+            left: 50%;
+            top: 30px;
+            translate: -50%;
+            border-radius: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-inline: 7px;
+        }
+        .img>img {
+            width: 89;
+            height: 40px;
+        }
+        .img {
+            padding-left: 20px;
+        }
+        .btn {
+            width: auto;
+            height: 48px;
+            border-radius: 100px;
+            font-weight: 600;
+            background-color: white;
+            cursor: pointer;
+            border: 0;
+            font-size: 17px;
+            padding-inline: 28px;
+        }
+        div.menu {
+            display: flex;
+            justify-content: flex-end;
+            align-items: stretch;
+            gap: 30px;
+            width: fit-content;
+            height: auto;
+            padding: 10px;
+            font-weight: 500;
+        }
+        div.menu a {
+            font-size: 18px;
+            color: white;
+            display: inline-block;
+            font-family: "Poppins", sans-serif;;
+        }
+        .arrow {
+            display: inline-block;
+            rotate: 90deg;
+            font-size: 21px;
+            font-weight: 600;
+        }
+        #login-btn {
+            background-color: red;
+            color: white;
+            padding-inline: 40px;
+        }
+        div.menu a:hover {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-bar">
+                <div class="img"><img src="https://cdn.masaischool.com/masai-website/masai_dark_853075d7cd.png" alt="logo"></div>
+                <button class="btn">Our Courses <i class="arrow">&gg;</i></button>
+                <div class="menu">
+                    <a href="#">Misogi AI</a>
+                    <a href="#">Placed</a>
+                    <a href="#">Hire From Us</a>
+                    <a href="#">Success Stories</a>
+                </div>
+                <button class="btn" id="login-btn">Login / Sign up</button>
+            </div>
+        </nav>
+    </header>
+</body>
+</html>
